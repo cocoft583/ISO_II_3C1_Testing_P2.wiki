@@ -7,6 +7,8 @@ Este repositorio contiene la implementación, desarrollo de los casos de pruebas
 | **Problema 2 (ET.02.03)** | **Paso 1: Implementación del Programa** | Alberto Barato - Jorge Assís de Oliveira |
 | **Problema 2 (ET.02.03)** | **Paso 2: Diseño de Casos de Prueba (Ejercicio Teórico)** | David Dionisio - Sebastián Medina |
 | **Problema 2 (ET.02.03)** | **Paso 3: Implementación de Pruebas jUnit (Prácticas)** | Andrés Doncel - Adrián Delgado |
+<br>
+<br>
 
 <table align="center">
   <tr>
