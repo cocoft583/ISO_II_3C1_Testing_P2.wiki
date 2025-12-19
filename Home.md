@@ -1,10 +1,5 @@
-### **¡Repositorio que se ocupa del Testing para el problema 2!**
-<div align="center">
-
-# Testing problema 2
-
+<h1 align="center">Testing Problema 2</h1>
 </div>
-
 Este repositorio contiene la implementación, desarrollo de los casos de pruebas y las pruebas generadas para JUnit del problema 2. La realización de cada apartado ha sido realizada por cada una de las parejas que fueron definidas. El reparto del trabajo se adjunta a continuación:
 
 | Problema | Tarea | Pareja Responsable |
@@ -13,13 +8,36 @@ Este repositorio contiene la implementación, desarrollo de los casos de pruebas
 | **Problema 2 (ET.02.03)** | **Paso 2: Diseño de Casos de Prueba (Ejercicio Teórico)** | David Dionisio - Sebastián Medina |
 | **Problema 2 (ET.02.03)** | **Paso 3: Implementación de Pruebas jUnit (Prácticas)** | Andrés Doncel - Adrián Delgado |
 
-
-Se adjunta a continuación el documento que contiene el Diseño de Casos de Prueba realizado por David Dionisio Laureano y Sebastián Medina Sánchez.
-
-[Descargar Documento PDF - ISO2-2025-GRUPO3C01-TESTING-P2.pdf](https://github.com/cocoft583/ISO_II_3C1_Testing_P2/blob/a56587237a40c59c9b2b0ac7d93dca82186361cc/doc/ISO2-2025-Grupo3c1-Testing-P2.pdf)
-
-Se adjunta también el documento en el que se aborda brevemente el plan de pruebas definido y la implementación de las mismas. Este documento ha sido realizado por Andrés Doncel Rodríguez de Diego y Adrián Delgado Martínez .
-
-[Descargar Documento PDF - Informe-ISO2-2025-GRUPO3C01-TESTING-P2.pdf](https://github.com/cocoft583/ISO_II_3C1_Testing_P2/blob/main/doc/Informe-ISO2-2025-Grupo3c1-Testing-P2.pdf)
+<table align="center">
+  <tr>
+    <th>Documento</th>
+    <th>Descripción</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/cocoft583/ISO_II_3C1_Testing_P2/blob/a56587237a40c59c9b2b0ac7d93dca82186361cc/doc/ISO2-2025-Grupo3c1-Testing-P2.pdf">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/8/87/PDF_file_icon.svg" width="60"><br>
+        <strong>ISO2-2025-Grupo3c1-Testing-P2.pdf</strong>
+      </a>
+    </td>
+    <td>
+      Diseño de Casos de Prueba realizado por <strong>David Dionisio Laureano</strong> y
+      <strong>Sebastián Medina Sánchez</strong>.
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/cocoft583/ISO_II_3C1_Testing_P2/blob/main/doc/Informe-ISO2-2025-Grupo3c1-Testing-P2.pdf">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/8/87/PDF_file_icon.svg" width="60"><br>
+        <strong>Informe-ISO2-2025-Grupo3c1-Testing-P2.pdf</strong>
+      </a>
+    </td>
+    <td>
+      Documento que describe el plan de pruebas y su implementación, elaborado por
+      <strong>Andrés Doncel Rodríguez de Diego</strong> y
+      <strong>Adrián Delgado Martínez</strong>.
+    </td>
+  </tr>
+</table>
 
 
